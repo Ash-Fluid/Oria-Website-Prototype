@@ -1,6 +1,6 @@
 # Oria website prototype
 
-Static prototype of a simplified fluidmedical.com: seven pages, no build step.
+Static prototype of a simplified fluidmedical.com: nine pages, no build step.
 
 | Page | File |
 |---|---|
@@ -11,6 +11,8 @@ Static prototype of a simplified fluidmedical.com: seven pages, no build step.
 | Perspectives | `perspectives.html` |
 | About | `about.html` |
 | Security | `security.html` |
+| Essay: Femtech opened the door | `femtech-opened-the-door.html` |
+| Essay: The biological intelligence era | `the-biological-intelligence-era.html` |
 
 Images are in `assets/`. The two test-card images are also embedded in the HTML.
 
@@ -26,6 +28,6 @@ Images are in `assets/`. The two test-card images are also embedded in the HTML.
 - Light and dark styles: the toggle is in the home page nav and the choice is remembered on the other pages.
 - This is a prototype. The waitlist form is not connected to anything.
 - Pages carry a `noindex` tag so search engines do not list them.
-- Links to pages that are not prototyped (Contact, Demo, and the two Perspectives essays) go to the live fluidmedical.com.
+- Links to pages that are not prototyped (Contact and Demo) go to the live fluidmedical.com.
 - The Oria page embeds the test flow from `https://ash-fluid.github.io/Oria-Testing-Process/`.
 - Fonts load from Google Fonts.

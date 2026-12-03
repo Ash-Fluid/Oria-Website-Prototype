@@ -211,6 +211,11 @@
   .voice-pair blockquote { font-size: clamp(24px, 2.6vw, 34px); line-height: 1.2; }
   @media (max-width: 760px) { .voice-pair { grid-template-columns: 1fr; } .voice-pair figure:nth-child(2) { margin-top: 0; } }
 
+  .persp-banner { margin-top: clamp(56px, 8vw, 104px); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 32px; padding: 20px 28px; border: 1px solid var(--line-on-cream); border-radius: 22px; text-decoration: none; color: inherit; transition: border-color .25s, background .25s; }
+  .persp-banner:hover { border-color: var(--rose-deep); background: rgba(201, 123, 138, .07); }
+  .persp-banner small { flex: 0 0 100%; }
+  .persp-banner b { font: 400 clamp(20px, 2vw, 26px)/1.2 var(--serif); letter-spacing: -.01em; }
+  .persp-banner span { font-size: 15px; font-weight: 500; border-bottom: 1px solid currentColor; padding-bottom: 2px; white-space: nowrap; }
   .today { padding: clamp(60px, 8vw, 110px) 0 clamp(70px, 9vw, 130px); }
   .today .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(32px, 7vw, 110px); align-items: center; }
   .today h3 { margin-top: 12px; font: 400 clamp(30px, 3.6vw, 48px)/1.08 var(--serif); }
@@ -379,6 +384,11 @@
             <figcaption><strong>Ivett Gonda</strong>, martial artist and stunt woman</figcaption>
           </figure>
         </div>
+        <a class="persp-banner rv" href="femtech-opened-the-door.html">
+          <small>Fluid Perspectives</small>
+          <b>Femtech opened the door. Women’s health is the market.</b>
+          <span>Read the essay</span>
+        </a>
       </div>
     </section>
 
