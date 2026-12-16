@@ -1,20 +1,25 @@
 # Oria website prototype
 
-Static prototype of a simplified fluidmedical.com: nine pages, no build step.
+Static prototype of a simplified fluidmedical.com: twelve pages, no build step.
 
 | Page | File |
 |---|---|
 | Home | `index.html` |
 | Oria (product) | `oria.html` |
 | Women's health | `womens-health.html` |
-| Clinical | `clinical.html` |
-| Perspectives | `perspectives.html` |
+| Research & Development | `clinical.html` |
+| FAQ | `faq.html` |
 | About | `about.html` |
-| Security | `security.html` |
+| Perspectives (under About) | `perspectives.html` |
+| Contact | `contact.html` |
+| Privacy notice | `privacy.html` |
+| Essay: Chris Geisler on patient-owned data | `patient-owned-data-and-womens-health.html` |
 | Essay: Femtech opened the door | `femtech-opened-the-door.html` |
 | Essay: The biological intelligence era | `the-biological-intelligence-era.html` |
 
-Images are in `assets/`. The two test-card images are also embedded in the HTML.
+`security.html` only forwards to the privacy notice. The Security page has been taken down.
+
+Images are in `assets/`. The test-card image is also embedded in the HTML.
 
 ## Publish with GitHub Pages
 
@@ -28,6 +33,6 @@ Images are in `assets/`. The two test-card images are also embedded in the HTML.
 - Light and dark styles: the toggle is in the home page nav and the choice is remembered on the other pages.
 - This is a prototype. The waitlist form is not connected to anything.
 - Pages carry a `noindex` tag so search engines do not list them.
-- Links to pages that are not prototyped (Contact and Demo) go to the live fluidmedical.com.
-- The Oria page embeds the test flow from `https://ash-fluid.github.io/Oria-Testing-Process/`.
+- Results shown on the pages are sample data.
+- The app demo and the test walkthrough are not linked while they are being reviewed.
 - Fonts load from Google Fonts.
